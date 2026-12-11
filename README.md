@@ -18,11 +18,13 @@ Thay vì dùng các thư viện hộp đen có sẵn, tôi tự xây dựng bộ
 
 | Dự án | Nền tảng | Vai trò trong hệ thống |
 | :--- | :--- | :--- |
-| **[CODE_PYTHON_FOR_ARM_ROBOT](https://github.com/drakking18/CODE_PYTHON_FOR_ARM_ROBOT)** | `Python` · `NumPy` · `SciPy` · `Web UI` | **Ứng dụng Web điều khiển & mô phỏng 3D:** Chuyển thể toàn bộ lõi thuật toán D-H 6D từ MATLAB sang Python, cung cấp giao diện Web tương tác thời gian thực để thiết lập thông số, tinh chỉnh ràng buộc và sẵn sàng kết nối phần cứng robot thật. |
-| **[CODE_MATLAB_FOR_ARM_ROBOT](https://github.com/drakking18/CODE_MATLAB_FOR_ARM_ROBOT)** | `MATLAB` | **Thư viện lõi & Kiểm chứng thuật toán:** Thiết kế, mô phỏng không gian làm việc 3D, kiểm thử độ hội tụ của bộ giải Giải tích/Jacobian và chuẩn hóa các điều kiện biên cơ khí. |
+| **[CODE_PYTHON_FOR_ARM_ROBOT](https://github.com/drakking18/CODE_PYTHON_FOR_ARM_ROBOT)** | `Python` `NumPy` `SciPy` `Web UI` | **Ứng dụng Web điều khiển & mô phỏng 3D:** Chuyển thể toàn bộ lõi thuật toán D-H 6D từ MATLAB sang Python, cung cấp giao diện Web tương tác thời gian thực để thiết lập thông số, tinh chỉnh ràng buộc và sẵn sàng kết nối phần cứng robot thật. |
+| **[CODE_MATLAB_FOR_ARM_ROBOT](https://github.com/drakking18/CODE_MATLAB_FOR_ARM_ROBOT)** | `MATLAB` | **Thư viện lõi & Kiểm chứng thuật toán:** Thiết kế, mô phỏng không gian làm việc 3D, kiểm thử độ hội tụ của bộ Giải tích/Jacobian và chuẩn hóa các điều kiện biên cơ khí. |
+| **[Arduino-Practice-Projects](https://github.com/drakking18/Arduino-Practice-Projects)** | `Arduino` `C++` `EasyEDA` | **Thực hành Hệ thống Nhúng & Thiết kế Mạch:** Chuỗi dự án làm chủ phần cứng từ tín hiệu số/tương tự, cảm biến, giao tiếp module đến cơ cấu chấp hành, kèm sơ đồ nguyên lý chuẩn kỹ thuật và mã nguồn điều khiển. |
 
 ---
 
 ### 🛠 Công Cụ & Kỹ Năng Chuyên Môn
 - **Mô phỏng & Tính toán kỹ thuật:** MATLAB, SolidWorks (mô hình hóa cơ khí & thông số hình học).
 - **Lập trình & Phát triển ứng dụng:** Python (NumPy, SciPy), xây dựng giao diện Web điều khiển ngoại tuyến, Git & GitHub.
+- **Hệ thống nhúng & Thiết kế mạch:** Lập trình vi điều khiển Arduino (C/C++), thiết kế sơ đồ nguyên lý (EasyEDA), giao tiếp cảm biến & cơ cấu chấp hành.
